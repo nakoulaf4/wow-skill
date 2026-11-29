@@ -1,0 +1,15 @@
+# Local study mirror (third-party copyrighted assets — never commit)
+igloo-inc-recreation/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+.env
+.env.*
